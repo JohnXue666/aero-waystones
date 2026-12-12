@@ -1,0 +1,48 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "aero_waystones"
+version = "1.0.0"
+displayName = "Aero Waystones"
+authors = "Iris"
+description = '''Waystones integration for Create Aeronautics. Waystone names follow the name of the Aeronautics structure they stand on (rename either side), only the player who placed a waystone may use or break it, and every structure that gets a named waystone is registered to a JSON list together with its Aeronautics structure code.'''
+
+[[mixins]]
+config = "aero_waystones.mixins.json"
+
+[[dependencies.aero_waystones]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.228,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aero_waystones]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aero_waystones]]
+modId = "waystones"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.aero_waystones]]
+modId = "balm"
+type = "required"
+versionRange = "[21.0.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aero_waystones]]
+modId = "sable"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

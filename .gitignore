@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Dev run directory (test server world, logs, EULA)
+run/
+
+# Third party dependency jars are not redistributed - see libs/README.md
+libs/*.jar
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log

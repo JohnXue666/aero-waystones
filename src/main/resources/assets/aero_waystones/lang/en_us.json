@@ -1,0 +1,5 @@
+{
+  "message.aero_waystones.only_owner_can_use": "Only the player who placed this waystone can use it.",
+  "message.aero_waystones.only_owner_can_break": "Only the player who placed this waystone can break it.",
+  "message.aero_waystones.structure_registered": "Structure \"%s\" registered (structure code: %s)"
+}

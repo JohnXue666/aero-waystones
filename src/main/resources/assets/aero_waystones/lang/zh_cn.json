@@ -1,0 +1,5 @@
+{
+  "message.aero_waystones.only_owner_can_use": "只有放置这块石碑的玩家才能使用它。",
+  "message.aero_waystones.only_owner_can_break": "只有放置这块石碑的玩家才能破坏它。",
+  "message.aero_waystones.structure_registered": "已登记结构「%s」（结构代码：%s）"
+}

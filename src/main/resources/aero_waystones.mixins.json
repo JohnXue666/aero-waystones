@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.iris.aerowaystones.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "StitchedSpriteMixin",
+    "SubLevelMixin",
+    "WaystoneBlockEntityBaseMixin",
+    "WaystoneImplMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
